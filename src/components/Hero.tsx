@@ -68,14 +68,14 @@ export function Hero() {
                 />
               </li>
               <li>
-                Previously I was building at{' '}
+                Previously I was fixing bugs for{' '}
                 <LinkText
                   variant="single-image-link"
                   text="Deckit"
                   href="https://deckit.ai/"
                   images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
                   withBorder
-                />{', and before that fixing bugs for '}
+                />{', '}
                 <LinkText
                   variant="single-image-link"
                   text="Composio"
@@ -206,14 +206,14 @@ export function Hero() {
               />
             </li>
             <li>
-              Previously I was building at{' '}
+              Previously I was fixing bugs for{' '}
               <LinkText
                 variant="single-image-link"
                 text="Deckit"
                 href="https://deckit.ai/"
                 images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
                 withBorder
-              />{', and before that fixing bugs for '}
+              />{', '}
               <LinkText
                 variant="single-image-link"
                 text="Composio"
