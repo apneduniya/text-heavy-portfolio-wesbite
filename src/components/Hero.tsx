@@ -93,7 +93,7 @@ export function Hero() {
                 />
               </li>
               <li>
-                I&apos;ve worked for 10+ companies since 2023
+                I&apos;ve worked for 15+ companies since 2023
               </li>
               <li>
                 In my free time, I contribute back to the community by {' '}
@@ -231,7 +231,7 @@ export function Hero() {
               />
             </li>
             <li>
-              I&apos;ve worked for 10+ companies since 2023
+              I&apos;ve worked for 15+ companies since 2023
             </li>
             <li>
               In my free time, I contribute back to the community by {' '}
