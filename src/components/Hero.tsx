@@ -35,7 +35,7 @@ export function Hero() {
           {/* Welcome paragraph - 75% width */}
           <div className="w-3/4">
             <p className="text-base text-gray-600">
-              Yo! I&apos;m Adarsh and this is my world (apneduniya). I think some crazy ideas and build them. Sometimes when I get bored, I write some random stuffs.
+              Yo! I&apos;m Adarsh and this is my world (apneduniya). I dream up crazy ideas and build them. When I get bored, I write about random stuff.
             </p>
           </div>
 
@@ -61,14 +61,21 @@ export function Hero() {
                 Currently I&apos;m working at{' '}
                 <LinkText
                   variant="single-image-link"
-                  text="Deckit"
-                  href="https://deckit.ai/"
-                  images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
+                  text="Fenon"
+                  href="https://www.fenon.ai/"
+                  images={{ src: "/logos/fenon.svg", alt: "Fenon" }}
                   withBorder
                 />
               </li>
               <li>
-                Previously I was fixing bugs for{' '}
+                Previously I was building at{' '}
+                <LinkText
+                  variant="single-image-link"
+                  text="Deckit"
+                  href="https://deckit.ai/"
+                  images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
+                  withBorder
+                />{', and before that fixing bugs for '}
                 <LinkText
                   variant="single-image-link"
                   text="Composio"
@@ -180,8 +187,8 @@ export function Hero() {
         {/* Welcome paragraph */}
         <p className="text-base text-gray-600">
           Yo! I&apos;m Adarsh and this is my space (apneduniya). <br />
-          I think some crazy ideas and build them. Sometimes when I get bored,  <br />
-          I write some random stuffs.
+          I dream up crazy ideas and build them. When I get bored, <br />
+          I write about random stuff.
         </p>
 
         {/* Summary section */}
@@ -192,14 +199,21 @@ export function Hero() {
               Currently I&apos;m working at{' '}
               <LinkText
                 variant="single-image-link"
-                text="Deckit"
-                href="https://deckit.ai/"
-                images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
+                text="Fenon"
+                href="https://www.fenon.ai/"
+                images={{ src: "/logos/fenon.svg", alt: "Fenon" }}
                 withBorder
               />
             </li>
             <li>
-              Previously I was fixing bugs for{' '}
+              Previously I was building at{' '}
+              <LinkText
+                variant="single-image-link"
+                text="Deckit"
+                href="https://deckit.ai/"
+                images={{ src: "/logos/deckit.svg", alt: "Deckit" }}
+                withBorder
+              />{', and before that fixing bugs for '}
               <LinkText
                 variant="single-image-link"
                 text="Composio"
