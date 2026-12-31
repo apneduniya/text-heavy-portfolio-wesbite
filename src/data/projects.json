@@ -2,6 +2,12 @@
   "title": "PROJECTS",
   "projects": [
     {
+      "logo": "/logos/buildersoftiu.webp",
+      "name": "Builders of TIU",
+      "url": "buildersof.tech/",
+      "description": "Ranks Techno India University students on what they build"
+    },
+    {
       "logo": "/logos/avasara.webp",
       "name": "Avasara",
       "url": "avasara.thatsmeadarsh.com/",
